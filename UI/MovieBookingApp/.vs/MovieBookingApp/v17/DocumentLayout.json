@@ -1,0 +1,301 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\historycontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:historycontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\homecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:homecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\homecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:homecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\homecontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:homecontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\moviecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:moviecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\selecseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:selecseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\moviecontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:moviecontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\foodcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:foodcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\settingcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:settingcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|d:\\y4\\project\\moviebookingapp\\ui\\moviebookingapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{564359D6-79BB-4530-BFDF-574A5699726C}|MovieBookingApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 183,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADgvx8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:50:38.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:44:34.499Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MovieControl.cs [Design]",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\MovieControl.cs",
+              "RelativeDocumentMoniker": "MovieControl.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\MovieControl.cs [Design]",
+              "RelativeToolTip": "MovieControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:49:43.035Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\Login.cs",
+              "RelativeDocumentMoniker": "Login.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\Login.cs [Design]",
+              "RelativeToolTip": "Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T05:38:24.766Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeControl.cs [Design]",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\HomeControl.cs",
+              "RelativeDocumentMoniker": "HomeControl.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\HomeControl.cs [Design]",
+              "RelativeToolTip": "HomeControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:48:27.904Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeControl.Designer.cs",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\HomeControl.Designer.cs",
+              "RelativeDocumentMoniker": "HomeControl.Designer.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\HomeControl.Designer.cs",
+              "RelativeToolTip": "HomeControl.Designer.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAYwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:32:14.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MovieControl.Designer.cs",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\MovieControl.Designer.cs",
+              "RelativeDocumentMoniker": "MovieControl.Designer.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\MovieControl.Designer.cs",
+              "RelativeToolTip": "MovieControl.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:31:57.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SelecSeat.cs [Design]",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\SelecSeat.cs",
+              "RelativeDocumentMoniker": "SelecSeat.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\SelecSeat.cs [Design]",
+              "RelativeToolTip": "SelecSeat.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T07:00:40.851Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeControl.cs",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\HomeControl.cs",
+              "RelativeDocumentMoniker": "HomeControl.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\HomeControl.cs",
+              "RelativeToolTip": "HomeControl.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T06:20:34.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "movie.cs [Design]",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\movie.cs",
+              "RelativeDocumentMoniker": "movie.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\movie.cs [Design]",
+              "RelativeToolTip": "movie.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:41:09.703Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SettingControl.cs [Design]",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\SettingControl.cs",
+              "RelativeDocumentMoniker": "SettingControl.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\SettingControl.cs [Design]",
+              "RelativeToolTip": "SettingControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:50:21.505Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FoodControl.cs [Design]",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\FoodControl.cs",
+              "RelativeDocumentMoniker": "FoodControl.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\FoodControl.cs [Design]",
+              "RelativeToolTip": "FoodControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:50:01.678Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HistoryControl.cs [Design]",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\HistoryControl.cs",
+              "RelativeDocumentMoniker": "HistoryControl.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\HistoryControl.cs [Design]",
+              "RelativeToolTip": "HistoryControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:49:19.321Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "movie.cs",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\movie.cs",
+              "RelativeDocumentMoniker": "movie.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\movie.cs",
+              "RelativeToolTip": "movie.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAowHcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:27:14.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\y4\\project\\MovieBookingApp\\UI\\MovieBookingApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:15:41.708Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
